@@ -1,8 +1,8 @@
-e1fd7382a67214bbd87412428b5a499c *eve-blueprints-en-US.xml.gzip
+b94d94926ec44391b88e2e4ddd36ca8c *eve-blueprints-en-US.xml.gzip
 aa0d99a7ab6ad8dbb3b3f6abf86d50d1 *eve-certificates-en-US.xml.gzip
 2f62ffc075ce849a8d918c0e2def6d7d *eve-geography-en-US.xml.gzip
-652f2376a6671a542ae3122672a586c4 *eve-items-en-US.xml.gzip
+eaf9e7c63e7515a7571badc9a7bc5ad8 *eve-items-en-US.xml.gzip
 7a9470b41c818c294d885369aa7ab090 *eve-masteries-en-US.xml.gzip
-9ae91d72cbe6ac1fcf96245448f94e88 *eve-properties-en-US.xml.gzip
-81ff23eaf607f86f69f18c7813ee8677 *eve-reprocessing-en-US.xml.gzip
-4d96de4bb3904018864ea6efe3419f91 *eve-skills-en-US.xml.gzip
+0e9b543076abe67c5bd48b397a9bf065 *eve-properties-en-US.xml.gzip
+cde44ae613638b573c7d8fd89507de4d *eve-reprocessing-en-US.xml.gzip
+3429bf4154530744f7d9bdd19c8baf59 *eve-skills-en-US.xml.gzip
